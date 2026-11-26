@@ -86,7 +86,6 @@
     <Compile Include="AlertType.cs" />
     <Compile Include="FailedLoginAlert.cs" />
     <Compile Include="IAlert.cs" />
-    <Compile Include="ILoginDetectionStrategy.cs" />
     <Compile Include="ISecurityAlertObserver.cs" />
     <Compile Include="LoginSearchManager.cs" />
     <Compile Include="LoginSecurityAnalyzer.cs" />
