@@ -1,5 +1,4 @@
-﻿[
-
+[
   {
     "Username": "Sarah",
     "IPAddress": "192.168.1.10",
@@ -12,7 +11,6 @@
     "Timestamp": "2026-11-01T09:01:00",
     "IsSuccessful": true
   },
-
   {
     "Username": "Bryan",
     "IPAddress": "192.167.1.10",
@@ -61,7 +59,6 @@
     "Timestamp": "2026-11-08T09:00:00",
     "IsSuccessful": false
   },
-
   {
     "Username": "Bryan",
     "IPAddress": "192.168.1.50",
@@ -80,7 +77,6 @@
     "Timestamp": "2026-11-08T09:08:00",
     "IsSuccessful": false
   },
-
   {
     "Username": "Daniel",
     "IPAddress": "192.168.1.50",
@@ -93,7 +89,6 @@
     "Timestamp": "2026-11-01T09:12:00",
     "IsSuccessful": false
   },
-
   {
     "Username": "Bryan",
     "IPAddress": "192.168.1.50",
@@ -106,7 +101,6 @@
     "Timestamp": "2026-11-08T09:16:00",
     "IsSuccessful": true
   },
-
   {
     "Username": "Daniel",
     "IPAddress": "192.168.1.50",
@@ -221,7 +215,6 @@
     "Timestamp": "2026-11-08T11:18:00",
     "IsSuccessful": false
   },
-
   {
     "Username": "Morgan",
     "IPAddress": "192.168.1.80",
@@ -234,5 +227,4 @@
     "Timestamp": "2026-11-08T11:20:00",
     "IsSuccessful": true
   }
-
 ]
