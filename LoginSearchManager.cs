@@ -22,5 +22,19 @@ namespace CET_2007_ASSIGNMENT
             }
             return results;
         }
+        public List<LoginAttempt> SearchByIPAddress(List<LoginAttempt> attempts, string IPAddress)
+        {
+            List<LoginAttempt> results = new List<LoginAttempt>();
+            foreach (LoginAttempt attempt in attempts)
+            {
+                if (attempt.IPAddress == IPAddress)
+                {
+                    results.Add(attempt);
+                }
+
+
+            }
+            return results;
+        }
     }
 }
